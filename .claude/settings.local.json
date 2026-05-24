@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__plugin_context7_context7__resolve-library-id",
+      "mcp__plugin_context7_context7__query-docs",
+      "WebFetch(domain:tanstack.com)",
+      "WebFetch(domain:socket.io)",
+      "Read(//Users/hungnd/.claude/**)",
+      "Bash(chmod +x *)",
+      "Bash(brew install *)",
+      "Bash(brew tap *)",
+      "Bash(grep -E \"/\\(ghostty|iTerm|Terminal|kitty|alacritty\\)$\")",
+      "Bash(/opt/homebrew/opt/fzf/install *)",
+      "Bash(ghostty --help)",
+      "Bash(ghostty +show-config)",
+      "Skill(update-config)",
+      "Bash(bash /Users/hungnd/.claude/statusline.sh)",
+      "Bash(env)",
+      "Bash(bash *)",
+      "Bash(gh --version)",
+      "Bash(gh auth *)",
+      "Bash(gh api *)"
+    ]
+  }
+}
